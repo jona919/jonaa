@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Resume - Jonalisa T. Ramos</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      background-color: #f8f9fa;
+      transition: 0.3s ease;
+    }
+
+    body.dark-mode {
+      background-color: #121212;
+      color: #ffffff;
+    }
+
+    .bg-mauve {
+      background-color: #9b6b7e !important;
+    }
+
+    .bg-soft {
+      background-color: #f4ece8 !important;
+    }
+
+    body.dark-mode .bg-soft {
+      background-color: #2a2a2a !important;
+    }
+
+    body.dark-mode .bg-mauve {
+      background-color: #3a1f2c !important;
+    }
+
+    .section-title {
+      letter-spacing: 3px;
+      font-size: 1rem;
+      text-transform: uppercase;
+    }
+
+    .photo {
+      width: 200px;
+      height: 200px;
+      border-radius: 50%;
+      object-fit: cover;
+      background: white;
+      overflow: hidden;
+      border: 5px solid white;
+    }
+
+    .photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .progress {
+      height: 8px;
+    }
+
+    .hobby {
+      border: 2px solid #9b6b7e;
+      color: #9b6b7e;
+      padding: 5px 12px;
+      border-radius: 5px;
+      font-size: 13px;
+      margin: 3px;
+      display: inline-block;
+    }
+
+    body.dark-mode .hobby {
+      color: #e6b8c7;
+      border-color: #e6b8c7;
+    }
+
+    .toggle-btn {
+      position: fixed;
+      top: 15px;
+      right: 15px;
+      z-index: 1000;
+    }
+  </style>
+</head>
+
+<body>
+
+<button class="btn btn-dark btn-sm toggle-btn" onclick="toggleMode()">🌙</button>
+
+<div class="container my-4">
+  <div class="row g-0 shadow rounded overflow-hidden">
+
+    <div class="col-md-5 bg-mauve text-white p-4 text-center">
+
+      <h1 class="fw-bold text-uppercase">Jonalisa<br>Ramos</h1>
+      <hr class="w-75 mx-auto border-light">
+      <p class="text-uppercase">IT Student</p>
+
+      <div class="my-4 d-flex justify-content-center">
+        <div class="photo">
+          <img src="jonaptty.jpg" alt="Profile Photo">
+        </div>
+      </div>
+
+      <div class="mt-4">
+        <h6 class="section-title text-light">Profile</h6>
+        <p class="small">
+          Enthusiastic IT student passionate about software development and problem-solving.
+        </p>
+      </div>
+
+      <div class="mt-4">
+        <h6 class="section-title text-light">Education</h6>
+        <p class="small mb-2">
+          <strong>BS Information Technology</strong><br>
+          Ilocos Sur Community College<br>
+          Present (3rd Year)
+        </p>
+        <p class="small mb-2">
+          <strong>Senior High School</strong><br>
+          Lussoc National High School<br>
+          2021 – 2023
+        </p>
+        <p class="small">
+          <strong>Junior High School</strong><br>
+          Lussoc National High School<br>
+          2017 – 2021
+        </p>
+      </div>
+
+    </div>
+
+    <div class="col-md-7 bg-soft p-4">
+
+      <div class="mb-4">
+        <h6 class="section-title text-secondary">Internship Experience</h6>
+        <h6 class="fw-bold">On-the-Job Training (OJT)</h6>
+        <p class="fst-italic text-muted small">2024 – 2025</p>
+        <ul class="small">
+          <li>Applied theoretical knowledge in real-world settings</li>
+          <li>Improved teamwork and communication skills</li>
+        </ul>
+      </div>
+
+      <div class="mb-4">
+        <h6 class="section-title text-secondary">Skills</h6>
+
+        <div class="mb-3">
+          <div class="d-flex justify-content-between small">
+            <span>Web Development</span><span>75%</span>
+          </div>
+          <div class="progress">
+            <div class="progress-bar bg-secondary" style="width:75%"></div>
+          </div>
+        </div>
+
+        <div class="mb-3">
+          <div class="d-flex justify-content-between small">
+            <span>Microsoft Office</span><span>85%</span>
+          </div>
+          <div class="progress">
+            <div class="progress-bar bg-secondary" style="width:85%"></div>
+          </div>
+        </div>
+
+        <div class="mb-3">
+          <div class="d-flex justify-content-between small">
+            <span>Hardware & Networking</span><span>70%</span>
+          </div>
+          <div class="progress">
+            <div class="progress-bar bg-secondary" style="width:70%"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="mb-4">
+        <h6 class="section-title text-secondary">Hobbies</h6>
+        <span class="hobby">Reading</span>
+        <span class="hobby">Music</span>
+        <span class="hobby">Technology</span>
+        <span class="hobby">Learning</span>
+      </div>
+
+      <div>
+        <h6 class="section-title text-secondary">Contact</h6>
+        <p class="small mb-1">📞 +63 997 639 3700</p>
+        <p class="small mb-1">✉️ jonalisaramos6@gmail.com</p>
+        <p class="small">📍 Calautit, Sto. Domingo, Ilocos Sur</p>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="text-center mt-4">
+    <button class="btn btn-dark" onclick="window.print()">Download / Print</button>
+  </div>
+</div>
+
+<script>
+  function toggleMode() {
+    document.body.classList.toggle('dark-mode');
+  }
+</script>
+
+</body>
+</html>
